@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=17617899225500949183",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "肉まぶし専門店 稀",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:00-15:00, 17:00-20:30",
+      "月曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "火曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "水曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "木曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "金曜日の営業時間": "11:00-14:30",
+      "土曜日の営業時間": "11:00-15:00, 17:00-20:30"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://gion-mare.com/",
+    "https://www.google.com/maps?cid=17617899225500949183",
+    "https://www.tablecheck.com/ja/nikumabushi-mare/reserve/message"
+  ],
+  "photoSource": {
+    "folder": "1uPbJJap03UFT4m66ZrV60sawqKM3wB6a",
+    "hero": {
+      "driveId": "1tpedAl-I04Mi6BudMDNHgeHl0ZTn0mJA",
+      "title": "IMG_9979.JPG",
+      "width": 1200,
+      "height": 675
+    },
+    "detail": {
+      "driveId": "1nHHid3PVM0oZLyJ_ndDpZuK-qk7Vuyqc",
+      "title": "IMG_9978.JPG",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "omissions": [
+    "公式TableCheck予約リンクの最終URLは親側確認要。暫定bookingは確認済み公開電話。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
